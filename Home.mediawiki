@@ -1,0 +1,12 @@
+Welcome to the SMSboomber wiki!
+
+
+Adalah script yang bisa digunakan untuk melakukan Bom Sms ke nomor tertentu
+
+
+**Penginstalan di termux** 
+> pkg update && pkg upgrade 
+> pkg install php git 
+> git clone https://github.com/KangColly/SMSboomber 
+> cd SMSboomber 
+> php sms1.php 
